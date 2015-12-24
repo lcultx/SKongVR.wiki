@@ -19,10 +19,10 @@ Welcome to the SkongVR wiki!
 
 #####Threejs相关资源：
 * [Three.js官方文档](http://threejs.org/docs/)
-* 春雷写的 [WebGL源码注释](https://github.com/omni360/three.js.sourcecode)
+* 春雷同学写的 [WebGL源码注释](https://github.com/omni360/three.js.sourcecode)
 * DefinitelyTyped的 [Three.js类型定义](https://github.com/DefinitelyTyped/DefinitelyTyped/blob/master/threejs/three.d.ts)
 
 
 
 #####技术社区
-* [Sanwu.org](http://bbs.sanwu.org) 许阳搭的社区专注游戏引擎和图形学的讨论，有[WebGL](http://bbs.sanwu.org/c/webgl)和[Three.js](http://bbs.sanwu.org/c/webgl/threejs)的专题，有问题欢迎大家来这里立贴讨论
+* [Sanwu.org](http://bbs.sanwu.org) 许阳同学搭的社区，主要专注游戏引擎和图形学，有[WebGL](http://bbs.sanwu.org/c/webgl)和[Three.js](http://bbs.sanwu.org/c/webgl/threejs)的专题，有问题欢迎大家来这里立贴讨论。
