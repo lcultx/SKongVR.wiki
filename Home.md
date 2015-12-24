@@ -8,7 +8,6 @@ Welcome to the SkongVR wiki!
 * [Typescript设计模式](https://github.com/torokmark/design_patterns_in_typescript)
 
 #####Web前端和WebGL相关资料
-主要是文档了：
 * [Mozilla的文档](https://developer.mozilla.org/en-US/docs/Web/API)
 * [Typescript对ES6的抽象定义](https://github.com/Microsoft/TypeScript/blob/master/lib/lib.es6.d.ts)
 * [WebGL 1.0 API手册](https://www.khronos.org/files/webgl/webgl-reference-card-1_0.pdf)
