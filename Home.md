@@ -25,4 +25,4 @@ Welcome to the SkongVR wiki!
 
 
 #####技术社区
-* [Sanwu.org](http://bbs.sanwu.org) 许阳搭的社区专注游戏引擎和图形学的讨论，有[WebGL](http://bbs.sanwu.org/c/webgl)和[Three.js](http://bbs.sanwu.org/c/webgl/threejs)的专题
+* [Sanwu.org](http://bbs.sanwu.org) 许阳搭的社区专注游戏引擎和图形学的讨论，有[WebGL](http://bbs.sanwu.org/c/webgl)和[Three.js](http://bbs.sanwu.org/c/webgl/threejs)的专题，有问题欢迎大家来这里立贴讨论
