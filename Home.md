@@ -6,6 +6,7 @@ Welcome to the SKongVR Wiki!
 * [司空网WebGL开发规范](https://github.com/gastrodia/SKongVR/wiki/%E5%8F%B8%E7%A9%BA%E7%BD%91WebGL%E5%BC%80%E5%8F%91%E8%A7%84%E8%8C%83)
 * [Typescript中文手册](https://github.com/vilic/typescript-guide)
 * [Typescript设计模式](https://github.com/torokmark/design_patterns_in_typescript)
+* [[Typescript New Features](https://github.com/Microsoft/TypeScript/wiki/What%27s-new-in-TypeScript) 和 [Typescript Roadmap](https://github.com/Microsoft/TypeScript/wiki/Roadmap)]
 
 #####Web前端和WebGL相关资料
 * [Mozilla的文档](https://developer.mozilla.org/en-US/docs/Web/API)
